@@ -1,0 +1,10 @@
+DATABASE SETUP
+
+1. Set a NEW PostgreSQL password for the postgres user. The previous password was
+   visible in a screenshot, so do not keep using it.
+2. Do not put the password in application.properties or commit it to Git.
+3. From the project root, start the app by running:
+
+   DB_PASSWORD='your-new-password' ./mvnw spring-boot:run
+
+Replace the example value with your new PostgreSQL password.

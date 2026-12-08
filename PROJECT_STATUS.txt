@@ -1,0 +1,23 @@
+Academic ERP - current implementation status
+
+Implemented in this archive:
+- Spring Boot project and PostgreSQL/JPA configuration (password supplied through DB_PASSWORD environment variable)
+- Student and Hostel entities matching the fields currently provided from the professor's diagram
+- StudentRepository and HostelRepository
+- HostelService for listing, filtering, allocating, modifying, and vacating rooms
+- Duplicate-room-allocation checks so one student cannot be assigned to multiple rooms through these service methods
+- HostelController routes
+- Thymeleaf rooms.html page with room filters and allocation forms
+- CSRF tokens included in POST forms
+
+Not yet implemented:
+- Admin/Normal User role setup and authorization rules
+- Google OAuth client registration (requires credentials from Google Cloud Console)
+- Student and room create/edit screens or seed data
+- Required SQL create/alter/insert deliverables and conceptual/logical diagrams
+- Automated integration tests against a running PostgreSQL database
+
+Run from the project directory:
+  DB_PASSWORD='your-postgres-password' ./mvnw spring-boot:run
+
+Do not commit credentials. Configure DB_PASSWORD in your local shell or secret manager.
